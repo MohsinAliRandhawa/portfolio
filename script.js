@@ -58,11 +58,11 @@ function initTypingEffect() {
   if (!element) return;
 
   const strings = [
-    'Cloud & Infrastructure Engineer',
-    'DevSecOps Specialist',
-    'Python & Automation Enthusiast',
-    'Aspiring Cloud Security Engineer',
-    'Full Stack Developer'
+    'DevOps & Cloud Infrastructure Intern',
+    'Linux · Networking · Windows Server',
+    'Active Directory & Group Policy',
+    'Aspiring DevSecOps Engineer',
+    'Full-Stack Developer (Next.js)'
   ];
 
   let stringIndex = 0;

@@ -1625,3 +1625,22 @@ section {
     align-items: center;
   }
 }
+
+
+/* ── Polish pass 2026-12-21: contrast, badges, mobile, focus ── */
+:root { --text-secondary: #a7b3c7; --text-muted: #7c8aa5; }
+.hero-badge { justify-content: center; text-align: center; padding: 8px 22px; line-height: 1.4; }
+.skill-tag, .project-tech span { display: inline-flex; align-items: center; justify-content: center; text-align: center; line-height: 1.35; }
+.project-tech { display: flex; flex-wrap: wrap; gap: 8px; }
+.terminal-output { overflow-wrap: anywhere; }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; }
+@media (max-width: 480px) {
+  .container { padding: 0 18px; }
+  .hero-badge { font-size: 0.8rem; padding: 8px 18px; max-width: 100%; }
+  .hero-title { white-space: normal; min-height: 2.6em; }
+  .btn { width: 100%; max-width: 320px; justify-content: center; }
+  .terminal-body { font-size: 0.82rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}

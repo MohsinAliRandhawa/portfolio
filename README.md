@@ -1,43 +1,31 @@
-# Mohsin Ali Randhawa —  Portfolio 🛡️
+# Mohsin Ali Randhawa — Portfolio
 
-Welcome to the source code for my personal portfolio website! This project is designed with a dark, glassmorphic aesthetic to reflect my focus on **Cloud Security**, **DevSecOps**, and **Python Automation**.
+Personal portfolio website of **Mohsin Ali Randhawa** — DevOps & Cloud Infrastructure Intern at the University of Narowal, currently in his 8th semester (BSCS, expected May 2027), aspiring DevSecOps engineer.
 
-## 🌐 Live Demo
+## 🌐 Live Site
 https://mohsinalirandhawa.vercel.app
 
-## 🚀 Technologies Used
-* **HTML5:** Semantic structure for optimal SEO and accessibility.
-* **CSS3:** Custom properties (variables), Flexbox/Grid layouts, glassmorphism, glowing neon borders, and advanced animations (no external CSS frameworks).
-* **JavaScript (Vanilla):** 
-  * Matrix Rain Canvas Effect
-  * Particle Network Background
-  * Typing Animation
-  * IntersectionObserver for Scroll Reveals
-  * 3D Tilt Effect on Project Cards
+## 👤 About
+- IT / Networking Intern, University of Narowal (Sep 2026 – Present): lab networking, domain join, Group Policy, Windows Server 2019 setup and 2016 → 2019 migration of user accounts and OUs
+- Learning DevOps; interest in security; future goal: DevSecOps engineer
+- Languages: Urdu (native), English (professional working), Korean (elementary)
 
-## 📂 Project Structure
-* `index.html`: The main single-page portfolio.
-* `style.css`: The "CyberShield" design system (colors, layout, animations).
-* `script.js`: Interactive JavaScript engine.
-* `assets/`: Contains images such as the profile photo.
+## 🚀 Featured Work
+- **Smart Wearz** — live full-stack hoodies store: https://smartwearz.online · [source](https://github.com/MohsinAliRandhawa/smart-wearz)
+- **Bhatti Travels** — B2B flight booking website built as a project: https://bhattitravels.com
+- More projects are listed on the site and on [GitHub](https://github.com/MohsinAliRandhawa).
 
-## 💻 Local Development
-This is a static website. To view it locally, you can simply open `index.html` in your web browser. 
+## 🛠️ Built With
+- **HTML5 / CSS3** — semantic structure, custom properties, glassmorphism, responsive layout (no CSS framework)
+- **Vanilla JavaScript** — typing animation, scroll reveals, canvas background effects
 
-For the best experience (to avoid CORS issues with certain JS features if added later), run a local server:
+## 💻 Run Locally
 ```bash
-# Using Python
 python -m http.server 8080
-
-# Or using Node.js
-npx serve
 ```
-Then visit `http://localhost:8080` in your browser.
+Then open `http://localhost:8080`.
 
 ## 📬 Contact
-* **LinkedIn:** [mohsinalirandhawa](https://www.linkedin.com/in/mohsinalirandhawa/)
-* **GitHub:** [MohsinAliRandhawa](https://github.com/MohsinAliRandhawa)
-* **Email:** hafizmohsinali64@gmail.com
-
----
-*Designed & Built by Mohsin Ali Randhawa*
+- LinkedIn: https://www.linkedin.com/in/mohsinalirandhawa/
+- GitHub: https://github.com/MohsinAliRandhawa
+- Email: hafizmohsinali64@gmail.com
