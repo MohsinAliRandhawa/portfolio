@@ -1,7 +1,5 @@
 # Mohsin Ali Randhawa — Portfolio
 
-![Portfolio website of Mohsin Ali Randhawa](assets/portfolio.png)
-
 Personal portfolio website of **Mohsin Ali Randhawa** — DevOps & Cloud Infrastructure Intern at the University of Narowal, currently in his 8th semester (BSCS, expected May 2027), aspiring DevSecOps engineer.
 
 ## 🌐 Live Site
